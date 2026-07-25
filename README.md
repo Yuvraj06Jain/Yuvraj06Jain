@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td width="240" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
   <img src="./atom.svg" width="220" alt="atom animation" />
 </td>
 <td valign="middle">
