@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g transform="translate(110,110) rotate(0)">
+    <path d="M -95,0 A 95,38 0 1,1 95,0 A 95,38 0 1,1 -95,0" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.5"/>
+    <circle r="6" fill="#58a6ff">
+      <animateMotion dur="6s" repeatCount="indefinite"
+        path="M -95,0 A 95,38 0 1,1 95,0 A 95,38 0 1,1 -95,0"/>
+    </circle>
+  </g>
+
+  <g transform="translate(110,110) rotate(60)">
+    <path d="M -95,0 A 95,38 0 1,1 95,0 A 95,38 0 1,1 -95,0" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.5"/>
+    <circle r="6" fill="#58a6ff">
+      <animateMotion dur="6s" repeatCount="indefinite" begin="-2s"
+        path="M -95,0 A 95,38 0 1,1 95,0 A 95,38 0 1,1 -95,0"/>
+    </circle>
+  </g>
+
+  <g transform="translate(110,110) rotate(120)">
+    <path d="M -95,0 A 95,38 0 1,1 95,0 A 95,38 0 1,1 -95,0" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.5"/>
+    <circle r="6" fill="#58a6ff">
+      <animateMotion dur="6s" repeatCount="indefinite" begin="-4s"
+        path="M -95,0 A 95,38 0 1,1 95,0 A 95,38 0 1,1 -95,0"/>
+    </circle>
+  </g>
+
+  <circle cx="110" cy="110" r="16" fill="#58a6ff" opacity="0.3" filter="url(#glow)"/>
+  <circle cx="110" cy="110" r="12" fill="#58a6ff"/>
+</svg>
