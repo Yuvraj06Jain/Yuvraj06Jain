@@ -1,7 +1,7 @@
 <table>
 <tr>
-<td width="320" valign="middle" align="center">
-  <img src="./atom.svg" width="300" alt="atom animation" />
+<td width="400" valign="middle" align="center">
+  <img src="./atom.svg" width="350" alt="atom animation" />
 </td>
 <td valign="middle">
 
