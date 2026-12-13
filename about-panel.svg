@@ -55,6 +55,33 @@
   <g>
     <rect x="170" y="256" width="140" height="120" rx="6" fill="#0d1117"/>
     <text x="182" y="278" font-size="11" fill="#3fb950">02</text>
+    <text x="182" y="308" font-size="26" fill="#58a6ff">Et</text>
+    <text x="182" y="330" font-size="10" fill="#3fb950">EchoTwin</text>
+    <text x="182" y="348" font-size="10.5" fill="#c9d1d9">Connect App</text>
+    <text x="182" y="362" font-size="10.5" fill="#c9d1d9">Rust</text>
+  </g>
+
+  <g>
+    <rect x="320" y="256" width="140" height="120" rx="6" fill="#0d1117"/>
+    <text x="332" y="278" font-size="11" fill="#3fb950">03</text>
+    <text x="332" y="308" font-size="26" fill="#58a6ff">Ex</text>
+    <text x="332" y="330" font-size="10" fill="#3fb950">Exekutor</text>
+    <text x="332" y="348" font-size="10.5" fill="#c9d1d9">Cluster Work</text>
+    <text x="332" y="362" font-size="10.5" fill="#c9d1d9">C</text>
+  </g>
+
+  <g>
+    <rect x="20" y="392" width="140" height="120" rx="6" fill="#0d1117"/>
+    <text x="32" y="414" font-size="11" fill="#3fb950">04</text>
+    <text x="32" y="444" font-size="26" fill="#58a6ff">Sy</text>
+    <text x="32" y="466" font-size="10" fill="#3fb950">SY-Shell</text>
+    <text x="32" y="484" font-size="10.5" fill="#c9d1d9">Shell</text>
+    <text x="32" y="498" font-size="10.5" fill="#c9d1d9">C</text>
+  </g>
+
+  <g>
+    <rect x="170" y="392" width="140" height="120" rx="6" fill="#0d1117"/>
+    <text x="182" y="414" font-size="11" fill="#3fb950">05</text>
     <text x="182" y="308" font-size="26" fill="#58a6ff">Dc</text>
     <text x="182" y="330" font-size="10" fill="#3fb950">DevCard</text>
     <text x="182" y="348" font-size="10.5" fill="#c9d1d9">Profile card</text>
@@ -62,38 +89,11 @@
   </g>
 
   <g>
-    <rect x="320" y="256" width="140" height="120" rx="6" fill="#0d1117"/>
-    <text x="332" y="278" font-size="11" fill="#3fb950">03</text>
+    <rect x="320" y="392" width="140" height="120" rx="6" fill="#0d1117"/>
+    <text x="332" y="414" font-size="11" fill="#3fb950">06</text>
     <text x="332" y="308" font-size="26" fill="#58a6ff">Wb</text>
     <text x="332" y="330" font-size="10" fill="#3fb950">Personal Website</text>
     <text x="332" y="348" font-size="10.5" fill="#c9d1d9">My Portfolio Website</text>
     <text x="332" y="362" font-size="10.5" fill="#c9d1d9">HTML</text>
-  </g>
-
-  <g>
-    <rect x="20" y="392" width="140" height="120" rx="6" fill="#0d1117"/>
-    <text x="32" y="414" font-size="11" fill="#3fb950">04</text>
-    <text x="32" y="444" font-size="26" fill="#58a6ff">Tt</text>
-    <text x="32" y="466" font-size="10" fill="#3fb950">Tic-Tac-Toe</text>
-    <text x="32" y="484" font-size="10.5" fill="#c9d1d9">Console game</text>
-    <text x="32" y="498" font-size="10.5" fill="#c9d1d9">Python, Javascript</text>
-  </g>
-
-  <g>
-    <rect x="170" y="392" width="140" height="120" rx="6" fill="#0d1117"/>
-    <text x="182" y="414" font-size="11" fill="#3fb950">05</text>
-    <text x="182" y="444" font-size="26" fill="#58a6ff">Tw</text>
-    <text x="182" y="466" font-size="10" fill="#3fb950">TWIXT</text>
-    <text x="182" y="484" font-size="10.5" fill="#c9d1d9">Terminal Game</text>
-    <text x="182" y="498" font-size="10.5" fill="#c9d1d9">C</text>
-  </g>
-
-  <g>
-    <rect x="320" y="392" width="140" height="120" rx="6" fill="#0d1117"/>
-    <text x="332" y="414" font-size="11" fill="#3fb950">06</text>
-    <text x="332" y="444" font-size="26" fill="#58a6ff">Up</text>
-    <text x="332" y="466" font-size="9" fill="#3fb950">Unplugged</text>
-    <text x="332" y="484" font-size="10.5" fill="#c9d1d9">CLI Music Player</text>
-    <text x="332" y="498" font-size="10.5" fill="#c9d1d9">C</text>
   </g>
 </svg>
